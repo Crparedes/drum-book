@@ -9,7 +9,7 @@ project:
     - digital representation
     - CODATA
   authors:
-    - Members of the CODATA DRUM Task Group
+    - CODATA DRUM Task Group
   github: stuchalk/CODATA-DRUM
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
   toc:
