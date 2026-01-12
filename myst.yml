@@ -8,8 +8,6 @@ project:
     - units of measurement
     - digital representation
     - CODATA
-  authors:
-    - CODATA DRUM Task Group
   github: stuchalk/CODATA-DRUM
   # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
   toc:
@@ -20,14 +18,12 @@ project:
     - file: publications.md
     - file: taskgroup.md
     - file: resources.md
+    - file: index.md
   references:
     guide: https://mystmd.org/guide
     
 site:
   template: book-theme
-  parts:
-    primary_sidebar_footer: |
-      ```{image} images/drumbeat.jpg```
   options:
     logo: images/drum_logo.jpg
     numbered_references: true

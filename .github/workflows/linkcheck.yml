@@ -1,0 +1,25 @@
+name: Link Checker
+
+on:
+  # Trigger the workflow on pushes to the main branch and pull requests
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  # Allow manual trigger from the GitHub Actions tab
+  workflow_dispatch:
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Check Links
+      uses: lycheeverse/lychee-action@v1
+      with:
+        # Point to files within your repository (e.g., Markdown files)
+        args: --verbose "**/*.md"
+        fail: true
