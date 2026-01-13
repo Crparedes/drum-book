@@ -1,4 +1,4 @@
-.idea/
-_build/
+.idea/*
+_build/*
 images/drum_logo.gcimgd
 Pipfile.lock

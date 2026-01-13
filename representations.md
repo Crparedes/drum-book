@@ -1,4 +1,4 @@
----
+ ---
 authors:
   - name: Stuart Chalk
     orcid: https://orcid.org/0000-0002-0703-7776
@@ -32,6 +32,7 @@ This data was last reviewed on: January 11, 2026
 | [NERC P06 - BODC-approved data storage units](https://vocab.nerc.ac.uk/collection/P06/current/)        | BODC       | Environmental Science |
 | [UNECE Rec 20 - Units of Measure in Trade](https://service.unece.org/trade/uncefact/vocabulary/rec20/) | UNECE      | International Trade   |
 | [UnitsML](https://github.com/unitsml/unitsdb)                                                          | Metanorma  | General               |
+| [WMO Codes Registry - Measurement Unit](https://codes.wmo.int/wmdr/_unit)                              | WMO        | Weather               |
 
 :::{index} inventory
 :::
@@ -61,6 +62,7 @@ This data was last reviewed on: January 11, 2026
 | [Fhir.Metrics](https://github.com/FirelyTeam/Fhir.Metrics)                           | Firely                  | C++                | Healthcare    |
 | [craft-units](https://github.com/nystudio107/craft-units)                            | NYStudio107             | Python/Craft       | General       | 
 | [cf-units](https://cf-units.readthedocs.io/en/latest/)                               | SciTools                | Python             | Climate       |
+| [go-units](https://github.com/bcicen/go-units)                                       | bcicen                  | Go                 | General       |
 | [mathjs](https://mathjs.org/)                                                        | Jos de Jong             | JavaScript/Node.js | General       |
 | [Measurement Units for R](https://github.com/PhpUnitsOfMeasure/php-units-of-measure) | PhpUnitsOfMeasure       | PHP                | General       |
 | [PHP Units of Measure](https://r-quantities.github.io/units/)                        | R Quantities            | R                  | General       |
@@ -68,6 +70,7 @@ This data was last reviewed on: January 11, 2026
 | [ruby-units](https://github.com/olbrich/ruby-units)                                  | Kevin Olbrich           | Ruby               | General       |
 | [safe-units](https://github.com/jscheiny/safe-units)                                 | Jonah Scheinerman       | TypeScript         | General       |
 | [UDUNITS](https://www.unidata.ucar.edu/software/udunits)                             | UCAR                    | C                  | Earth Science |
+| [units](https://github.com/llnl/units)                                               | LLNL                    | C++                | General       |
 | [Units](https://github.com/nholthaus/units)                                          | Nic Holthaus            | C++                | General       |
 | [Unit API](https://unitsofmeasurement.github.io/unit-api/)                           | Werner Keil             | Java               | General       |
 | [Units and Quantities](https://reference.wolfram.com/language/guide/Units.html)      | Wolfram                 | Wolfram Language   | General       |
@@ -85,15 +88,22 @@ This data was last reviewed on: January 11, 2026
 :::{index} inventory
 :::
 ## Legacy Systems
+- [csunits](https://github.com/cureos/csunits) (C# framework)
 - [Hackathon-Ayurveda](https://github.com/sanjaytharagesh31/Hackathon-Ayurveda) (conversion of ancient Ayurveda units)
+- [Library for Quantity Kinds and Units](https://www.w3.org/2005/Incubator/ssn/ssnx/qu/qu) (w3c work)
+- [MeasurementJs](https://github.com/Philzen/measurement.js) (JavaScript implementation)
 - [PixelMed Java UCUM Toolkit](https://pixelmed.com/ucum.html) (implementation of UCUM in Java)
 - [pyucum](https://stomioka.github.io/ucum/) (UCUM conversion and verification in Python)
 - [Squants](https://github.com/typelevel/squants) (package for the Scala programming language)
+- [UnitOf](https://github.com/Digidemic/UnitOf) (for Java, JavaScript, C#)
+- [Unit Converter](https://github.com/skoyah/unit-converter) (for PHP)
 - [UOMo](https://eclipse.dev/uomo/) (units for Eclipse - incubating)
 
 :::{index} inventory
 :::
 ## Other Unit Related Resources
 - [Quantities, Units, Dimensions, Values (QUDV)](https://www.omgwiki.org/OMGSysML/doku.php?id=sysml-qudv:quantities_units_dimensions_values_qudv) (historical site with unit related lnks)
+- [UCUM Web Services](https://ucum.nlm.nih.gov/ucum-service.html) 
 - [UCUM-LHC Validation & Conversion of UCUM Codes](https://lhncbc.github.io/ucum-lhc/)
 - [UDUNITS -> UCUM Units Converter](https://coastwatch.pfeg.noaa.gov/erddap/convert/units.html)
+- [Units & Measures (Examples) WolframAlpha](https://www.wolframalpha.com/examples/science-and-technology/units-and-measures/)
