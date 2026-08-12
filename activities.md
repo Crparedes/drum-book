@@ -1,7 +1,7 @@
 # Activities
 
 ## Projects
-- [CODATA Fundamental Constants API](https://api.codata.org/drum/constants) (Pascal Heus)
+- [CODATA Fundamental Constants API](https://api.codata.org/drum/constants/) (Pascal Heus)
 - Units of Measurement Interoperability Service (UMIS) (Chalk)
   - [Proof of Concept](https://umis.stuchalk.domains.unf.edu/)
   - Full version late 2026
