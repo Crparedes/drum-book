@@ -9,12 +9,14 @@ max_retries = 5
 # Wait time in seconds between retries for transient errors (e.g. 503)
 retry_wait_time = 3
 
-# Acceptable status codes (e.g., 429 rate limits shouldn't fail CI if retry succeeds)
+# Acceptable status codes (strictly 200/206/429)
 accept = [200, 206, 429]
 
-# Exclude patterns (only Google Docs links which require auth)
+# Exclude patterns for sites requiring authentication or blocking headless CI runners
 exclude = [
   'https://docs\.google\.com/.*',
+  'https://www\.w3\.org/2005/Incubator/.*',
+  'https://coastwatch\.pfeg\.noaa\.gov/.*',
 ]
 
 # Host-specific rate limiting to avoid 429 / 503 throttling
