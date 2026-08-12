@@ -30,7 +30,7 @@ This data was last reviewed on: January 11, 2026
 | System                                                                                                 | Maintainer | Domain                |
 |:-------------------------------------------------------------------------------------------------------|:-----------|:----------------------|
 | [NERC P06 - BODC-approved data storage units](https://vocab.nerc.ac.uk/collection/P06/current/)        | BODC       | Environmental Science |
-| [UNECE Rec 20 - Units of Measure in Trade](https://service.unece.org/trade/uncefact/vocabulary/rec20/) | UNECE      | International Trade   |
+| [UNECE Rec 20 - Units of Measure in Trade](https://vocabulary.uncefact.org/) | UNECE      | International Trade   |
 | [UnitsML](https://github.com/unitsml/unitsdb)                                                          | Metanorma  | General               |
 | [WMO Codes Registry - Measurement Unit](https://codes.wmo.int/wmdr/_unit)                              | WMO        | Weather               |
 

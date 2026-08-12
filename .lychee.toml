@@ -1,0 +1,27 @@
+# Lychee link checker configuration file
+
+# Custom User-Agent to avoid bot blocks (403 Forbidden) on sensitive servers
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+
+# Maximum number of retries before reporting a failure
+max_retries = 5
+
+# Wait time in seconds between retries for transient errors (e.g. 503)
+retry_wait_time = 3
+
+# Acceptable status codes (e.g., 429 rate limits shouldn't fail CI if retry succeeds)
+accept = [200, 206, 429]
+
+# Exclude patterns (only Google Docs links which require auth)
+exclude = [
+  'https://docs\.google\.com/.*',
+]
+
+# Host-specific rate limiting to avoid 429 / 503 throttling
+[hosts."www.gnu.org"]
+request_interval = "1s"
+concurrency = 1
+
+[hosts."coastwatch.pfeg.noaa.gov"]
+request_interval = "1s"
+concurrency = 1

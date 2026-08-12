@@ -1,0 +1,12 @@
+[project]
+name = "drum-book"
+version = "0.1.0"
+description = "CODATA DRUM Task Group website and report"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "jupyter-book>=2.1.6",
+]
+
+[dependency-groups]
+dev = []
