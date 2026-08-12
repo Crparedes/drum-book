@@ -136,7 +136,7 @@ We welcome contributions from researchers, software developers, ontologists, and
 
 ### Ways to Contribute
 
-1. **Update the Unit Systems Inventory:** If you know of a missing software package, ontology, or vocabulary related to units of measurement, add it to [`representations.md`](file:///Users/pascal/Library/CloudStorage/Dropbox/git-codata/drum-book/representations.md).
+1. **Update the Unit Systems Inventory:** If you know of a missing software package, ontology, or vocabulary related to units of measurement, add it to [`representations.md`](./representations.md).
 2. **Fix Typos or Outdated Links:** Submit a pull request with updated documentation or references.
 3. **Join the Task Group:** We actively encourage membership from diverse scientific disciplines and geographic regions.
 

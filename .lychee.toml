@@ -25,3 +25,7 @@ concurrency = 1
 [hosts."coastwatch.pfeg.noaa.gov"]
 request_interval = "1s"
 concurrency = 1
+
+[hosts."www.w3.org"]
+request_interval = "1s"
+concurrency = 1
