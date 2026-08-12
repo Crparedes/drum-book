@@ -11,7 +11,7 @@ authors:
 
 One of the main activities of the DRUM TG is to inventory the many different systems that have been created to implement
 units of measurement in digital systems.  These range from encoding standards, to latex presentation, to ontologies, 
-and many more. Below you will find links to available units representation systems.  If you know of a system that is 
+and many more. Below you will find links to available unit representation systems.  If you know of a system that is 
 missing, please contact [Stuart Chalk](mailto:schalk@unf.edu).
 
 This data was last reviewed on: January 11, 2026
@@ -102,7 +102,7 @@ This data was last reviewed on: January 11, 2026
 :::{index} inventory
 :::
 ## Other Unit Related Resources
-- [Quantities, Units, Dimensions, Values (QUDV)](https://www.omgwiki.org/OMGSysML/doku.php?id=sysml-qudv:quantities_units_dimensions_values_qudv) (historical site with unit related lnks)
+- [Quantities, Units, Dimensions, Values (QUDV)](https://www.omgwiki.org/OMGSysML/doku.php?id=sysml-qudv:quantities_units_dimensions_values_qudv) (historical site with unit-related lnks)
 - [UCUM Web Services](https://ucum.nlm.nih.gov/ucum-service.html) 
 - [UCUM-LHC Validation & Conversion of UCUM Codes](https://lhncbc.github.io/ucum-lhc/)
 - [UDUNITS -> UCUM Units Converter](https://coastwatch.pfeg.noaa.gov/erddap/convert/units.html)

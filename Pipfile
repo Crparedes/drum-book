@@ -9,5 +9,4 @@ jupyter-book = "*"
 [dev-packages]
 
 [requires]
-python_version = "3.13"
-python_full_version = "3.13.11"
+python_version = "3.14"

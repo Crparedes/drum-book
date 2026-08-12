@@ -1,10 +1,10 @@
 # Activities
 
 ## Projects
-- [CODATA Fundamental Constants API](https://api.codata.org/drum/constants) (Pascal Hues)
+- [CODATA Fundamental Constants API](https://api.codata.org/drum/constants) (Pascal Heus)
 - Units of Measurement Interoperability Service (UMIS) (Chalk)
   - [Proof of Concept](https://umis.stuchalk.domains.unf.edu/)
-  - Full version summer 2026
+  - Full version late 2026
 
 ## Meetings
 - SciDataCon 2025: [Units, Symbols and Terminology for Data Driven Science: Philosophy to Pragmatism](https://scidatacon.org/event/9/contributions/49/)
