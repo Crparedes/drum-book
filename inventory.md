@@ -10,57 +10,67 @@ authors:
 # Unit Systems Inventory
 
 One of the main activities of the DRUM TG is to inventory the many different systems that have been created to implement
-units of measurement in digital systems.  These range from encoding standards, to latex presentation, to ontologies, 
-and many more. Below you will find links to available unit representation systems.  If you know of a system that is 
+units of measurement in digital systems. These range from encoding standards, to latex presentation, to ontologies,
+and many more. Below you will find links to available unit representation systems. If you know of a system that is
 missing, please contact [Stuart Chalk](mailto:schalk@unf.edu).
 
 This data was last reviewed on: January 11, 2026
 
-:::{index} inventory
+:::{index} Encoding Formats
 :::
+
 ## Encoding formats
+
 | System                                                                | Maintainer            | Domain    |
-|:----------------------------------------------------------------------|:----------------------|:----------|
+| :-------------------------------------------------------------------- | :-------------------- | :-------- |
 | [VO Units](https://www.ivoa.net/documents/VOUnits/)                   | IVOA                  | Astronomy |
 | [Unified Code for Units of Measurement (UCUM)](https://ucum.org/ucum) | Regenstrief Institute | Medicine  |
 
-:::{index} inventory
+:::{index} Vocabularies
 :::
-## Vocabularies
-| System                                                                                                 | Maintainer | Domain                |
-|:-------------------------------------------------------------------------------------------------------|:-----------|:----------------------|
-| [NERC P06 - BODC-approved data storage units](https://vocab.nerc.ac.uk/collection/P06/current/)        | BODC       | Environmental Science |
-| [UNECE Rec 20 - Units of Measure in Trade](https://vocabulary.uncefact.org/home) | UNECE      | International Trade   |
-| [UnitsML](https://github.com/unitsml/unitsdb)                                                          | Metanorma  | General               |
-| [WMO Codes Registry - Measurement Unit](https://codes.wmo.int/wmdr/_unit)                              | WMO        | Weather               |
 
-:::{index} inventory
+## Vocabularies
+
+| System                                                                                          | Maintainer | Domain                |
+| :---------------------------------------------------------------------------------------------- | :--------- | :-------------------- |
+| [NERC P06 - BODC-approved data storage units](https://vocab.nerc.ac.uk/collection/P06/current/) | BODC       | Environmental Science |
+| [UNECE Rec 20 - Units of Measure in Trade](https://vocabulary.uncefact.org/home)                | UNECE      | International Trade   |
+| [UnitsML](https://github.com/unitsml/unitsdb)                                                   | Metanorma  | General               |
+| [WMO Codes Registry - Measurement Unit](https://codes.wmo.int/wmdr/_unit)                       | WMO        | Weather               |
+
+:::{index} Presentation Formats
 :::
+
 ## Presentation Formats
+
 | System                                                            | Maintainer    | Language | Domain    |
-|:------------------------------------------------------------------|:--------------|:---------|:----------|
+| :---------------------------------------------------------------- | :------------ | :------- | :-------- |
 | [siunitx](https://github.com/josephwright/siunitx)                | Joseph Wright | LaTex    | General   |
 | [mhchem](https://mhchem.github.io/MathJax-mhchem/) (\pu function) | Martin Hensel | LaTex    | Chemistry |
 
-:::{index} inventory
+:::{index} Ontologies
 :::
+
 ## Ontologies
+
 | System                                                                                      | Maintainer       | Domain                |
-|:--------------------------------------------------------------------------------------------|:-----------------|:----------------------|
+| :------------------------------------------------------------------------------------------ | :--------------- | :-------------------- |
 | [Ontology of Units of Measure (OM)](http://www.ontology-of-units-of-measure.org/page/om-2)  | Hajo Rijgersberg | General               |
 | [Quantities, Units, Dimensions and Datatypes (QUDT)](https://qudt.org)                      | QUDT.org         | General               |
-| [SI Reference Point (SIRP)](https://si-digital-framework.org/SI?lang=en) (Beta)             | BIPM             | General               |
+| [SI Reference Point (SIRP)](https://si-digital-framework.org/SI?lang=en)                    | BIPM             | General               |
 | [SWEET Ontology - Units](https://github.com/ESIPFed/sweet/blob/master/src/reprSciUnits.ttl) | ESIP             | Environmental Science |
 | [Unit Ontology](https://github.com/bio-ontology-research-group/unit-ontology/)              | Robert Hoehndorf | Biological Science    |
 
-:::{index} inventory
+:::{index} Script Packages
 :::
-## Script Packages
-| System                                                                               | Maintainer              | Language           | Domain        | 
-|:-------------------------------------------------------------------------------------|:------------------------|:-------------------|:--------------|
+
+## Packages / Libraries
+
+| System                                                                               | Maintainer              | Language           | Domain        |
+| :----------------------------------------------------------------------------------- | :---------------------- | :----------------- | :------------ |
 | [Astropy](https://www.astropy.org/)                                                  | NumFOCUS                | Python             | Astronomy     |
 | [Fhir.Metrics](https://github.com/FirelyTeam/Fhir.Metrics)                           | Firely                  | C++                | Healthcare    |
-| [craft-units](https://github.com/nystudio107/craft-units)                            | NYStudio107             | Python/Craft       | General       | 
+| [craft-units](https://github.com/nystudio107/craft-units)                            | NYStudio107             | Python/Craft       | General       |
 | [cf-units](https://cf-units.readthedocs.io/en/latest/)                               | SciTools                | Python             | Climate       |
 | [go-units](https://github.com/bcicen/go-units)                                       | bcicen                  | Go                 | General       |
 | [mathjs](https://mathjs.org/)                                                        | Jos de Jong             | JavaScript/Node.js | General       |
@@ -77,17 +87,22 @@ This data was last reviewed on: January 11, 2026
 | [UnitsNet](https://github.com/angularsen/UnitsNet)                                   | Andreas Gullberg Larsen | .NET               | General       |
 | [UnitWise](https://github.com/joshwlewis/unitwise)                                   | Josh W Lewis            | Ruby               | General       |
 | [Unity](https://nxg.me.uk/dist/unity/) [of VOUnits]                                  | Norman Gray             | Java/C             | Astronomy     |
+| [uom](https://github.com/iliekturtles/uom)                                           | Mark Boutin             | Rust               | General       |
 
-:::{index} inventory
+:::{index} OS Packages
 :::
+
 ## OS Packages
+
 | System                                           | Maintainer               | OS  | Domain |
-|:-------------------------------------------------|:-------------------------|:----|:-------|
+| :----------------------------------------------- | :----------------------- | :-- | :----- |
 | [GNU Units](https://www.gnu.org/software/units/) | Free Software Foundation | GNU | Any    |
 
-:::{index} inventory
+:::{index} Legacy Systems
 :::
+
 ## Legacy Systems
+
 - [csunits](https://github.com/cureos/csunits) (C# framework)
 - [Hackathon-Ayurveda](https://github.com/sanjaytharagesh31/Hackathon-Ayurveda) (conversion of ancient Ayurveda units)
 - [Library for Quantity Kinds and Units](https://www.w3.org/2005/Incubator/ssn/ssnx/qu/qu) (w3c work)
@@ -99,11 +114,13 @@ This data was last reviewed on: January 11, 2026
 - [Unit Converter](https://github.com/skoyah/unit-converter) (for PHP)
 - [UOMo](https://eclipse.dev/uomo/) (units for Eclipse - incubating)
 
-:::{index} inventory
+:::{index} Unit Related Resources
 :::
+
 ## Other Unit Related Resources
+
 - [Quantities, Units, Dimensions, Values (QUDV)](https://www.omgwiki.org/OMGSysML/doku.php?id=sysml-qudv:quantities_units_dimensions_values_qudv) (historical site with unit-related lnks)
-- [UCUM Web Services](https://ucum.nlm.nih.gov/ucum-service.html) 
+- [UCUM Web Services](https://ucum.nlm.nih.gov/ucum-service.html)
 - [UCUM-LHC Validation & Conversion of UCUM Codes](https://lhncbc.github.io/ucum-lhc/)
 - [UDUNITS -> UCUM Units Converter](https://coastwatch.pfeg.noaa.gov/erddap/convert/units.html)
 - [Units & Measures (Examples) WolframAlpha](https://www.wolframalpha.com/examples/science-and-technology/units-and-measures/)

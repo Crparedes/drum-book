@@ -1,5 +1,7 @@
 # About the DRUM TG
 
+:::{index} Mission and Objectives
+:::
 ## Mission and Objectives
 
 The goal of this task group is to work with the International Science Unions to raise awareness of, educate, and 
@@ -14,6 +16,8 @@ are currently available. This, coupled with the movement toward FAIR data, will 
 of measurement are not second-class citizens in science, but rather the most important aspect of what is needed to make 
 data FAIR.
 
+:::{index} Significance
+:::
 ## Significance
 Every measurement made where a numerical value is generated requires the recording of and association with a unit of 
 measurement.  In the current research environment, where the paradigm is shifting to the digital publication of research
@@ -23,6 +27,8 @@ unit in a common unit system (e.g., the SI), the guidelines for formatting these
 often not followed. As a result, there is a significant problem in normalization of units and this is a significant 
 barrier to the interoperability of data.
 
+:::{index} Impact and Outcomes
+:::
 ## Impact (Outcomes and Achievements)
 - Recommendations for FAIR compliant, machine-actionable encoding of measurement units in different scenarios (e.g., 
   typesetting, spreadsheet, database, webpage)
@@ -30,6 +36,8 @@ barrier to the interoperability of data.
 - Best practices for adopting and implementing the recommended DRUM system
 - A Units of Measure Interoperability Service (UMIS) to enable unit web services
 
+:::{index} Schedule of planned activities
+:::
 ## Schedule of planned activities and outputs of the Task Group for 2026–2027
 - Increase the engagement with the International Science Unions, via their CODATA Ambassadors, to understand 
   domain-related issues concerning unit representation in Science and Social Science domains.

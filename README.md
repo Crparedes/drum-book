@@ -23,9 +23,8 @@ The CODATA DRUM Task Group aims to:
 
 ```text
 ├── intro.md               # Overview of the DRUM Task Group and mission
-├── activities.md          # Primary activities and strategic roadmap
-├── representations.md     # Inventory of 50+ digital unit representation systems
-├── publications.md        # Articles, presentations, and publications by DRUM
+├── activities.md          # Primary activities, strategic roadmap, and publications
+├── inventory.md           # Inventory of 50+ digital unit representation systems
 ├── taskgroup.md           # Roster, leadership, and member affiliations
 ├── resources.md           # External reference materials and links
 ├── myst.yml               # MyST Markdown / Jupyter-Book configuration
@@ -136,7 +135,7 @@ We welcome contributions from researchers, software developers, ontologists, and
 
 ### Ways to Contribute
 
-1. **Update the Unit Systems Inventory:** If you know of a missing software package, ontology, or vocabulary related to units of measurement, add it to [`representations.md`](./representations.md).
+1. **Update the Unit Systems Inventory:** If you know of a missing software package, ontology, or vocabulary related to units of measurement, add it to [`inventory.md`](./inventory.md).
 2. **Fix Typos or Outdated Links:** Submit a pull request with updated documentation or references.
 3. **Join the Task Group:** We actively encourage membership from diverse scientific disciplines and geographic regions.
 
