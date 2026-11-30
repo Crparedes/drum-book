@@ -74,9 +74,10 @@ This data was last reviewed on: January 11, 2026
 | [cf-units](https://cf-units.readthedocs.io/en/latest/)                               | SciTools                | Python             | Climate       |
 | [go-units](https://github.com/bcicen/go-units)                                       | bcicen                  | Go                 | General       |
 | [mathjs](https://mathjs.org/)                                                        | Jos de Jong             | JavaScript/Node.js | General       |
-| [Measurement Units for R](https://github.com/PhpUnitsOfMeasure/php-units-of-measure) | PhpUnitsOfMeasure       | PHP                | General       |
-| [PHP Units of Measure](https://r-quantities.github.io/units/)                        | R Quantities            | R                  | General       |
+| [Measurement Units for R](https://r-quantities.github.io/units/)                     | Edzer Pebesma           | R                  | General       |
+| [PHP Units of Measure](https://github.com/PhpUnitsOfMeasure/php-units-of-measure)    | PhpUnitsOfMeasure       | PHP                | General       |
 | [Pint](https://pint.readthedocs.io/en/stable/)                                       | Hernan Grecco           | Python             | General       |
+| [Quantities](https://python-quantities.readthedocs.io/en/stable/)                    | Darren Dale             | Python             | General       |
 | [ruby-units](https://github.com/olbrich/ruby-units)                                  | Kevin Olbrich           | Ruby               | General       |
 | [safe-units](https://github.com/jscheiny/safe-units)                                 | Jonah Scheinerman       | TypeScript         | General       |
 | [UDUNITS](https://www.unidata.ucar.edu/software/udunits)                             | UCAR                    | C                  | Earth Science |
