@@ -18,5 +18,5 @@ organizations to harmonize representation of measurement units in different type
 
 :::{index} Task Group Membership
 :::
-If you are interested in joining the task group, visit our [membership page](https://drum.codata.org/membership/), fill out this [application form](https://purl.org/codata/drum/join), or contact us at drum@coata.org.
+If you are interested in joining the task group, visit our [membership page](https://drum.codata.org/membership/), fill out this [application form](https://purl.org/codata/drum/join), or contact us at drum@codata.org.
 We are especially interested in recruiting new members that increase the diversity of the group.
